@@ -1,0 +1,12 @@
+torch
+torchvision
+monai
+numpy
+scipy
+scikit-image
+SimpleITK
+matplotlib
+trimesh
+vtk
+fenics
+pandas
